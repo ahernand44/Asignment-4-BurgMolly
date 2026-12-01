@@ -29,3 +29,24 @@ A classmate tested my website and followed the intended flow from the header to 
 6. Keep only one `<h1>` on the homepage and change "Sewing 101" to an `<h2>`.
 7. Move `POLISH.md` to the root of the repository.
 8. Add Lighthouse scores and a reflection.
+
+
+What I changed:
+
+Updated the homepage Explore Projects link so visitors can navigate to the Beginner Projects page.
+
+Improved the navigation between the homepage and Beginner Projects page.
+
+Added beginner sewing project cards with images, descriptions, and tutorial information to make the projects easier to explore.
+
+Improved the page structure and headings to make the content clearer and easier to follow.
+
+Fixed CSS issues, including spacing values, image sizing, and layout properties, based on the Assignment 9 feedback.
+
+Updated the Sewing 101 section to make it clearer and more visually consistent with the rest of the website.
+
+
+Still on my list
+Continue checking that all navigation links work across every page.
+Add tutorials for the remaining beginner projects.
+Make any additional accessibility or responsive design improvements identified during testing.
