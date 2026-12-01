@@ -86,9 +86,20 @@ header img { display: block; margin: 0 auto; }
   text-align: center; }
  .projects 
  { background:var(--color-accent); grid-column: 7 / 13; } 
+ 
  .sewing101 {
   grid-column: 1 / -1;
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  border: 2px solid #eee4d5;
   text-align: center;
+  padding: var(--space-l);
+}
+
+.sewing101 h2,
+.sewing101 h3 {
+  color: var(--color-primary);
+  margin-bottom: var(--space-m);
 }
 footer { border-style: dashed; background:var(--color-primary); grid-column: 1 / 13; color: #ecc59c; }
 
