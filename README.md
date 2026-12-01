@@ -73,3 +73,16 @@ A cold start takes **1–3 minutes**. Here's why:
 * **Your work is saved automatically.** Even if the Codespace stops, the files are stored on GitHub. You won't lose anything.  
 * **You get a fixed number of free hours per month** through the GitHub Student Developer Pack. A cold start uses some of those hours just booting up, so it's worth keeping one Codespace alive while you're actively working.  
 * **If you need to work offline,** you can always install VS Code and Git locally instead but it does take some set up — Codespaces is a convenience, not a requirement.
+
+
+
+
+
+
+Animations
+
+Smooth color transition on buttons and links — helps visitors recognize interactive elements.
+
+Project cards lift with a soft shadow on the Beginner Projects page — helps visitors notice the different projects.
+
+Hero text fades in on the homepage using @keyframes — creates a gentle introduction to the website.
