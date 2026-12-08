@@ -16,7 +16,46 @@
 
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <script src="script.js" defer></script>
+   
+   
+   
+  <!-- Focus Mode Overlay -->
+<div class="focus-overlay" id="focus-overlay">
+  <div class="focus-card">
+
+    <p class="focus-label">THE FOCUS CLUB</p>
+
+    <h2 id="focus-task" class="focus-task">
+      Your task goes here
+    </h2>
+
+    <div class="focus-timer" id="focus-timer">30:00</div>
+
+    <div class="focus-chicken" id="focus-chicken">
+      🐔 🥚 🥚 🥚
+    </div>
+
+    <p class="focus-message" id="focus-message">
+      Mama Hen is keeping you company. Stay focused.
+    </p>
+
+    <div class="focus-progress">
+      <div class="focus-progress-fill" id="focus-progress-fill"></div>
+    </div>
+
+    <div class="focus-controls">
+      <button class="focus-pause" id="pause-session">
+        Pause
+      </button>
+
+      <button class="focus-exit" id="exit-session">
+        End Session
+      </button>
+    </div>
+
+  </div>
+</div>
+ <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -26,11 +65,11 @@
         <nav class="navbar">
             <a href="#home" class="logo">earn your treat<span> ♡</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#how-it-works">How It Works</a></li>
-                <li><a href="#goals">My Goals</a></li>
-                <li><a href="#rewards">Rewards</a></li>
-            </ul>
+     <ul class="nav-links">
+    <li><a href="#how-it-works">How It Works</a></li>
+    <li><a href="#goals">My Goals</a></li>
+    <li><a href="#rewards">Rewards</a></li>
+</ul>
 
             <a href="#goals" class="nav-button">Get Started</a>
         </nav>
@@ -78,178 +117,50 @@
 
 
         <!-- How It Works -->
-        <section class="how-section" id="how-it-works">
+       
+<section class="how-section" id="how-it-works">
 
-            <div class="section-heading">
-                <p class="eyebrow">THE SIMPLE FORMULA</p>
-                <h2>Making productivity<br> a little sweeter.</h2>
-                <p>Three little steps can make a big difference.</p>
-            </div>
+    <div class="section-heading">
+        <p class="eyebrow">THE SIMPLE FORMULA</p>
+        <h2>Making productivity<br> a little sweeter.</h2>
+        <p>Three little steps can make a big difference.</p>
+    </div>
 
-            <div class="steps-grid">
+    <div class="steps-grid">
 
-                <article class="step-card">
-                    <div class="step-number">01</div>
-                    <div class="step-icon">✎</div>
-                    <h3>Pick Your Task</h3>
-                    <p>
-                        Have something you've been putting off?
-                        Choose a task and set a realistic focus goal.
-                    </p>
-                </article>
+        <a href="#goals" class="step-card">
+            <div class="step-number">01</div>
+            <div class="step-icon">✎</div>
+            <h3>Pick Your Task</h3>
+            <p>
+                Have something you've been putting off?
+                Choose a task and set a realistic focus goal.
+            </p>
+        </a>
 
-                <article class="step-card">
-                    <div class="step-number">02</div>
-                    <div class="step-icon">♡</div>
-                    <h3>Put In The Work</h3>
-                    <p>
-                        Focus, finish your session, and earn credits
-                        for your effort.
-                    </p>
-                </article>
+        <a href="#goals" class="step-card">
+            <div class="step-number">02</div>
+            <div class="step-icon">♡</div>
+            <h3>Put In The Work</h3>
+            <p>
+                Focus, finish your session, and earn credits
+                for your effort.
+            </p>
+        </a>
 
-                <article class="step-card">
-                    <div class="step-number">03</div>
-                    <div class="step-icon">✧</div>
-                    <h3>Pick Your Treat</h3>
-                    <p>
-                        Browse rewards from brands you love and use
-                        your credits to claim something special.
-                    </p>
-                </article>
+        <a href="#rewards" class="step-card">
+            <div class="step-number">03</div>
+            <div class="step-icon">✧</div>
+            <h3>Pick Your Treat</h3>
+            <p>
+                Browse rewards from brands you love and use
+                your credits to claim something special.
+            </p>
+        </a>
 
-            </div>
+    </div>
 
-        </section>
-
-
-        <!-- Goals Section -->
-        <section class="goals-section" id="goals">
-
-            <div class="goals-intro">
-                <p class="eyebrow">ONE THING AT A TIME</p>
-                <h2>What are we getting<br>done today?</h2>
-
-                <p>
-                    No more staring at your to-do list.
-                    Break things down, choose your focus time,
-                    and start somewhere.
-                </p>
-            </div>
-
-
-            <!-- Focus Session Card -->
-            <div class="task-card">
-
-                <div class="task-card-header">
-                    <span>YOUR FOCUS SESSION</span>
-                    <span class="heart">♡</span>
-                </div>
-
-                <label for="task-input">What are you working on?</label>
-
-                <input
-                    type="text"
-                    id="task-input"
-                    class="task-input"
-                    placeholder="e.g. Study for biology exam"
-                >
-
-                <fieldset class="time-fieldset">
-
-                    <legend class="field-label">
-                        CHOOSE YOUR FOCUS TIME
-                    </legend>
-
-                    <div class="time-options">
-
-                        <label>
-                            <input type="radio" name="focus-time" value="15">
-                            <span>15 min</span>
-                        </label>
-
-                        <label>
-                            <input type="radio" name="focus-time" value="30" checked>
-                            <span>30 min</span>
-                        </label>
-
-                        <label>
-                            <input type="radio" name="focus-time" value="45">
-                            <span>45 min</span>
-                        </label>
-
-                        <label>
-                            <input type="radio" name="focus-time" value="60">
-                            <span>60 min</span>
-                        </label>
-
-                    </div>
-
-                </fieldset>
-
-
-                <div class="credit-preview">
-                    <div>
-                        <span class="credit-label">POTENTIAL EARNINGS</span>
-                        <strong id="credit-preview">30 credits</strong>
-                    </div>
-
-                    <span class="credit-heart">♡</span>
-                </div>
-
-
-                <button
-                    type="button"
-                    id="start-session"
-                    class="primary-button full-button"
-                >
-                    Start My Session →
-                </button>
-
-
-                <p class="prototype-note" id="session-message">
-                    Choose your task and focus time to get started!
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- Reward Bank -->
-        <section class="bank-section" id="reward-bank">
-
-            <div class="bank-content">
-                <p class="eyebrow">LOOK AT YOU, GETTING THINGS DONE!</p>
-                <h2>Your reward bank.</h2>
-
-                <p>
-                    Every completed session brings you closer
-                    to something good.
-                </p>
-            </div>
-
-
-            <div class="balance-card">
-
-                <p>YOUR CURRENT BALANCE</p>
-
-                <div class="balance">
-                    <span id="credit-balance">0</span>
-                    <span>credits ♡</span>
-                </div>
-
-                <div class="progress-track">
-                    <div class="progress-fill" id="progress-fill"></div>
-                </div>
-
-                <p class="balance-caption" id="balance-caption">
-                    Your next treat is waiting!
-                </p>
-
-            </div>
-
-        </section>
+</section>
 
 
         <!-- Rewards Shop -->
