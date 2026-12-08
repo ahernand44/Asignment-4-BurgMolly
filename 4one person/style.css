@@ -1,0 +1,964 @@
+
+/* =========================
+   1. GENERAL STYLING
+========================= */
+
+:root {
+    --cream: #faf6f0;
+    --light-pink: #f2e3df;
+    --dusty-pink: #bd817c;
+    --dark-pink: #925b59;
+    --brown: #493a34;
+    --light-brown: #76645b;
+    --white: #ffffff;
+    --border: #e7dcd3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--brown);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.2;
+}
+
+section {
+    padding: 90px 8%;
+}
+
+
+/* =========================
+   2. NAVIGATION
+========================= */
+
+.site-header {
+    background-color: var(--cream);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--dusty-pink);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--dark-pink);
+}
+
+.nav-button {
+    background-color: var(--dusty-pink);
+    color: var(--white);
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: var(--dark-pink);
+}
+
+
+/* =========================
+   3. BUTTONS
+========================= */
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background-color: var(--dusty-pink);
+    color: var(--white);
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+.full-button {
+    width: 100%;
+}
+
+.light-button {
+    display: inline-block;
+    background-color: var(--white);
+    color: var(--dark-pink);
+    padding: 15px 28px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: transform 0.3s ease;
+}
+
+.light-button:hover {
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   4. HERO SECTION
+========================= */
+
+.hero {
+    min-height: 590px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.hero-content {
+    animation: fade-up 0.9s ease both;
+}
+
+.eyebrow {
+    color: var(--dark-pink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--dusty-pink);
+}
+
+.hero-description {
+    color: var(--light-brown);
+    max-width: 480px;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-note {
+    color: var(--light-brown);
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-image img {
+    height: 420px;
+    object-fit: cover;
+    border-radius: 180px 180px 12px 12px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 20px;
+    left: -25px;
+    background-color: var(--white);
+    padding: 14px 22px;
+    border-radius: 30px;
+    box-shadow: 0 5px 25px rgba(73, 58, 52, 0.12);
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+}
+
+.image-caption span {
+    color: var(--dusty-pink);
+}
+
+
+/* =========================
+   5. HOW IT WORKS
+========================= */
+
+.how-section {
+    background-color: var(--light-pink);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2,
+.goals-intro h2,
+.bank-content h2 {
+    font-size: clamp(34px, 4vw, 48px);
+    margin-bottom: 18px;
+}
+
+.section-heading > p:last-child {
+    color: var(--light-brown);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.step-card {
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px 28px;
+    position: relative;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.step-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(73, 58, 52, 0.08);
+}
+
+.step-number {
+    color: var(--dusty-pink);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.step-icon {
+    font-size: 35px;
+    color: var(--dusty-pink);
+    margin: 25px 0 15px;
+}
+
+.step-card h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.step-card p {
+    color: var(--light-brown);
+    font-size: 14px;
+}
+
+
+/* =========================
+   6. GOALS SECTION
+========================= */
+
+.goals-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.goals-intro p:last-child {
+    color: var(--light-brown);
+    max-width: 420px;
+    font-size: 15px;
+}
+
+.task-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: 0 12px 35px rgba(73, 58, 52, 0.06);
+}
+
+.task-card-header {
+    display: flex;
+    justify-content: space-between;
+    color: var(--dark-pink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 30px;
+}
+
+.heart {
+    font-size: 20px;
+}
+
+.task-card label,
+.field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.task-input {
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 14px;
+    color: var(--light-brown);
+    margin-bottom: 25px;
+}
+
+.time-options {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.time-options span {
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 9px 13px;
+    font-size: 12px;
+    color: var(--light-brown);
+}
+
+.time-options .selected-time {
+    background-color: var(--light-pink);
+    border-color: var(--dusty-pink);
+    color: var(--dark-pink);
+    font-weight: 700;
+}
+
+.credit-preview {
+    background-color: var(--light-pink);
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.credit-label {
+    display: block;
+    color: var(--dark-pink);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.credit-preview strong {
+    font-size: 22px;
+}
+
+.credit-heart {
+    font-size: 25px;
+    color: var(--dark-pink);
+}
+
+.prototype-note {
+    text-align: center;
+    color: var(--light-brown);
+    font-size: 10px;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   7. REWARD BANK
+========================= */
+
+.bank-section {
+    background-color: var(--light-pink);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.bank-content p:last-child {
+    color: var(--light-brown);
+    max-width: 400px;
+}
+
+.balance-card {
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.balance-card > p:first-child {
+    color: var(--dark-pink);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.balance {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin: 15px 0 20px;
+}
+
+.balance span {
+    color: var(--dusty-pink);
+    font-size: 20px;
+}
+
+.progress-track {
+    height: 9px;
+    background-color: var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 65%;
+    background-color: var(--dusty-pink);
+    border-radius: 20px;
+}
+
+.balance-caption {
+    color: var(--light-brown);
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   8. REWARD SHOP
+========================= */
+
+.rewards-section {
+    background-color: var(--cream);
+}
+
+.rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.reward-card {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.reward-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(73, 58, 52, 0.1);
+}
+
+.reward-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.reward-image img {
+    height: 190px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.reward-card:hover .reward-image img {
+    transform: scale(1.04);
+}
+
+.sponsored-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background-color: var(--cream);
+    color: var(--dark-pink);
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.reward-info {
+    padding: 20px;
+}
+
+.reward-info h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.reward-info > p {
+    color: var(--light-brown);
+    font-size: 12px;
+    min-height: 58px;
+}
+
+.reward-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+    margin-top: 15px;
+}
+
+.reward-bottom > span {
+    color: var(--dark-pink);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.redeem-button {
+    display: inline-block;
+    text-align: center;
+    background-color: var(--light-pink);
+    color: var(--dark-pink);
+    border-radius: 20px;
+    padding: 9px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.redeem-button:hover {
+    background-color: #e6cbc5;
+}
+
+.shop-disclaimer {
+    color: var(--light-brown);
+    font-size: 11px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+/* =========================
+   9. CLOSING SECTION
+========================= */
+
+.closing-section {
+    background-color: var(--dusty-pink);
+    color: var(--white);
+    text-align: center;
+    padding: 100px 8%;
+}
+
+.closing-section .eyebrow {
+    color: var(--white);
+}
+
+.closing-section h2 {
+    font-size: clamp(38px, 5vw, 58px);
+    margin-bottom: 20px;
+}
+
+.closing-section > p:not(.eyebrow) {
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   10. FOOTER
+========================= */
+
+.site-footer {
+    padding: 35px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.site-footer p {
+    color: var(--light-brown);
+    font-size: 12px;
+}
+
+.back-to-top {
+    color: var(--dark-pink);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   11. ANIMATION
+========================= */
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   12. ACCESSIBILITY
+========================= */
+
+a:focus-visible {
+    outline: 3px solid var(--dark-pink);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* =========================
+   13. MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 850px) {
+
+    section {
+        padding: 70px 6%;
+    }
+
+    .navbar {
+        padding: 18px 6%;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+
+    .hero {
+        gap: 35px;
+    }
+
+    .goals-section,
+    .bank-section {
+        gap: 35px;
+    }
+
+    .rewards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reward-image img {
+        height: 210px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    section {
+        padding: 60px 6%;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        padding: 9px 15px;
+        font-size: 11px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding-top: 65px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-image img {
+        height: 320px;
+        border-radius: 140px 140px 12px 12px;
+    }
+
+    .image-caption {
+        left: 10px;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .step-card {
+        padding: 28px;
+    }
+
+    .goals-section,
+    .bank-section {
+        grid-template-columns: 1fr;
+    }
+
+    .task-card {
+        padding: 25px 20px;
+    }
+
+    .time-options {
+        flex-wrap: wrap;
+    }
+
+    .balance {
+        font-size: 45px;
+    }
+
+    .rewards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reward-image img {
+        height: 230px;
+    }
+
+    .closing-section {
+        padding: 75px 6%;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* =========================
+   14. FUNCTIONAL CONTROLS
+========================= */
+
+/* Editable task input */
+.task-input {
+    display: block;
+    width: 100%;
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 14px;
+    color: var(--brown);
+    margin-bottom: 25px;
+}
+
+.task-input:focus {
+    outline: 2px solid var(--dusty-pink);
+    border-color: var(--dusty-pink);
+}
+
+.task-input::placeholder {
+    color: var(--light-brown);
+}
+
+/* Focus time options */
+.time-fieldset {
+    border: none;
+    min-width: 0;
+    margin-bottom: 25px;
+}
+
+.time-fieldset legend {
+    padding: 0;
+}
+
+.time-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.time-options label {
+    display: block;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Hide the default radio circles while keeping them accessible */
+.time-options input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.time-options label span {
+    display: inline-block;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 9px 15px;
+    font-size: 12px;
+    color: var(--light-brown);
+    transition: all 0.2s ease;
+}
+
+.time-options label:hover span {
+    border-color: var(--dusty-pink);
+    color: var(--dark-pink);
+}
+
+.time-options input:checked + span {
+    background-color: var(--light-pink);
+    border-color: var(--dusty-pink);
+    color: var(--dark-pink);
+    font-weight: 700;
+}
+
+.time-options input:focus-visible + span {
+    outline: 3px solid var(--dark-pink);
+    outline-offset: 3px;
+}
+
+/* Buttons */
+button {
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--dark-pink);
+    outline-offset: 4px;
+}
+
+.primary-button {
+    border: none;
+    cursor: pointer;
+}
+
+/* Reward shop buttons */
+.redeem-button {
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+    cursor: pointer;
+}
+
+/* My rewards section */
+.my-rewards-section {
+    background-color: var(--light-pink);
+}
+
+.empty-rewards {
+    text-align: center;
+    color: var(--light-brown);
+    background-color: var(--cream);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+    padding: 35px 20px;
+}
+
+#redeemed-rewards {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.redeemed-item {
+    background-color: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+    .time-options {
+        gap: 8px;
+    }
+
+    .time-options label span {
+        padding: 9px 12px;
+    }
+}

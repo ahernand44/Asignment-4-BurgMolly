@@ -1,0 +1,417 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Earn Your Treat helps students build better habits and earn sponsored rewards for reaching their goals.">
+
+    <title>Earn Your Treat | Work a Little. Earn a Little.</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo">earn your treat<span> ♡</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#goals">My Goals</a></li>
+                <li><a href="#rewards">Rewards</a></li>
+            </ul>
+
+            <a href="#goals" class="nav-button">Get Started</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="eyebrow">A LITTLE MOTIVATION GOES A LONG WAY</p>
+
+                <h1>
+                    You've got goals.<br>
+                    <span>We've got treats.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Stop putting it off until tomorrow. Turn your to-do list
+                    into little wins, earn credits for your hard work,
+                    and treat yourself to something you actually want.
+                </p>
+
+                <a href="#goals" class="primary-button">
+                    Let's Get Started <span>→</span>
+                </a>
+
+                <p class="hero-note">
+                    Small steps. Sweet rewards. Your kind of motivation.
+                </p>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero-study.jpg"
+                     alt="A cozy study desk with coffee, a notebook, and a laptop">
+
+                <div class="image-caption">
+                    <span>♡</span> Make today count.
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- How It Works -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="section-heading">
+                <p class="eyebrow">THE SIMPLE FORMULA</p>
+                <h2>Making productivity<br> a little sweeter.</h2>
+                <p>Three little steps can make a big difference.</p>
+            </div>
+
+            <div class="steps-grid">
+
+                <article class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">✎</div>
+                    <h3>Pick Your Task</h3>
+                    <p>
+                        Have something you've been putting off?
+                        Choose a task and set a realistic focus goal.
+                    </p>
+                </article>
+
+                <article class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">♡</div>
+                    <h3>Put In The Work</h3>
+                    <p>
+                        Focus, finish your session, and earn credits
+                        for your effort.
+                    </p>
+                </article>
+
+                <article class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">✧</div>
+                    <h3>Pick Your Treat</h3>
+                    <p>
+                        Browse rewards from brands you love and use
+                        your credits to claim something special.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Goals Section -->
+        <section class="goals-section" id="goals">
+
+            <div class="goals-intro">
+                <p class="eyebrow">ONE THING AT A TIME</p>
+                <h2>What are we getting<br>done today?</h2>
+
+                <p>
+                    No more staring at your to-do list.
+                    Break things down, choose your focus time,
+                    and start somewhere.
+                </p>
+            </div>
+
+
+            <!-- Focus Session Card -->
+            <div class="task-card">
+
+                <div class="task-card-header">
+                    <span>YOUR FOCUS SESSION</span>
+                    <span class="heart">♡</span>
+                </div>
+
+                <label for="task-input">What are you working on?</label>
+
+                <input
+                    type="text"
+                    id="task-input"
+                    class="task-input"
+                    placeholder="e.g. Study for biology exam"
+                >
+
+                <fieldset class="time-fieldset">
+
+                    <legend class="field-label">
+                        CHOOSE YOUR FOCUS TIME
+                    </legend>
+
+                    <div class="time-options">
+
+                        <label>
+                            <input type="radio" name="focus-time" value="15">
+                            <span>15 min</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="focus-time" value="30" checked>
+                            <span>30 min</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="focus-time" value="45">
+                            <span>45 min</span>
+                        </label>
+
+                        <label>
+                            <input type="radio" name="focus-time" value="60">
+                            <span>60 min</span>
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+
+                <div class="credit-preview">
+                    <div>
+                        <span class="credit-label">POTENTIAL EARNINGS</span>
+                        <strong id="credit-preview">30 credits</strong>
+                    </div>
+
+                    <span class="credit-heart">♡</span>
+                </div>
+
+
+                <button
+                    type="button"
+                    id="start-session"
+                    class="primary-button full-button"
+                >
+                    Start My Session →
+                </button>
+
+
+                <p class="prototype-note" id="session-message">
+                    Choose your task and focus time to get started!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Reward Bank -->
+        <section class="bank-section" id="reward-bank">
+
+            <div class="bank-content">
+                <p class="eyebrow">LOOK AT YOU, GETTING THINGS DONE!</p>
+                <h2>Your reward bank.</h2>
+
+                <p>
+                    Every completed session brings you closer
+                    to something good.
+                </p>
+            </div>
+
+
+            <div class="balance-card">
+
+                <p>YOUR CURRENT BALANCE</p>
+
+                <div class="balance">
+                    <span id="credit-balance">0</span>
+                    <span>credits ♡</span>
+                </div>
+
+                <div class="progress-track">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+
+                <p class="balance-caption" id="balance-caption">
+                    Your next treat is waiting!
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Rewards Shop -->
+        <section class="rewards-section" id="rewards">
+
+            <div class="section-heading">
+                <p class="eyebrow">YOU'VE EARNED YOURSELF A LITTLE SOMETHING</p>
+                <h2>The treat shop.</h2>
+
+                <p>
+                    Your favorite things, sponsored by brands
+                    that want to celebrate your progress.
+                </p>
+            </div>
+
+
+            <div class="rewards-grid">
+
+                <article class="reward-card">
+                    <div class="reward-image">
+                        <img src="images/coffee-reward.jpg"
+                             alt="A freshly made iced coffee in a glass">
+                        <span class="sponsored-label">SPONSORED</span>
+                    </div>
+
+                    <div class="reward-info">
+                        <h3>Coffee on Us</h3>
+                        <p>A little pick-me-up for your next study session.</p>
+
+                        <div class="reward-bottom">
+                            <span>100 credits</span>
+                            <button class="redeem-button" type="button" data-reward="coffee">
+                                View Reward
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="reward-card">
+                    <div class="reward-image">
+                        <img src="images/stationery-reward.jpg"
+                             alt="Pretty notebooks, pens, and colorful stationery">
+                        <span class="sponsored-label">SPONSORED</span>
+                    </div>
+
+                    <div class="reward-info">
+                        <h3>Study Essentials</h3>
+                        <p>Make your next study session a little prettier.</p>
+
+                        <div class="reward-bottom">
+                            <span>150 credits</span>
+                            <button class="redeem-button" type="button" data-reward="stationery">
+                                View Reward
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="reward-card">
+                    <div class="reward-image">
+                        <img src="images/boutique-reward.jpg"
+                             alt="A collection of fashionable clothing in a boutique">
+                        <span class="sponsored-label">SPONSORED</span>
+                    </div>
+
+                    <div class="reward-info">
+                        <h3>A Little Shopping</h3>
+                        <p>Something new to add to your wardrobe.</p>
+
+                        <div class="reward-bottom">
+                            <span>200 credits</span>
+                            <button class="redeem-button" type="button" data-reward="shopping">
+                                View Reward
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="reward-card">
+                    <div class="reward-image">
+                        <img src="images/surprise-reward.jpg"
+                             alt="A beautifully wrapped gift box with a ribbon">
+                        <span class="sponsored-label">SPONSORED</span>
+                    </div>
+
+                    <div class="reward-info">
+                        <h3>A Surprise Treat</h3>
+                        <p>Because sometimes the best things are unexpected.</p>
+
+                        <div class="reward-bottom">
+                            <span>250 credits</span>
+                            <button class="redeem-button" type="button" data-reward="surprise">
+                                View Reward
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+
+            <p class="shop-disclaimer">
+                Sample sponsored rewards. Actual offers depend on participating brands.
+            </p>
+
+        </section>
+
+
+        <!-- My Rewards -->
+        <section class="my-rewards-section" id="my-rewards">
+            <div class="section-heading">
+                <p class="eyebrow">LOOK WHAT YOU'VE EARNED</p>
+                <h2>My rewards.</h2>
+                <p>Your claimed treats will show up here.</p>
+            </div>
+
+            <div id="redeemed-rewards">
+                <p class="empty-rewards">
+                    No rewards yet. Your first treat is waiting!
+                </p>
+            </div>
+        </section>
+
+
+        <!-- Closing Section -->
+        <section class="closing-section">
+
+            <p class="eyebrow">YOUR NEXT LITTLE WIN STARTS HERE</p>
+
+            <h2>A little progress<br>goes a long way.</h2>
+
+            <p>
+                You don't have to do everything today.
+                Just start with something.
+            </p>
+
+            <a href="#goals" class="light-button">
+                Earn Your First Reward →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <a href="#home" class="logo">
+            earn your treat<span> ♡</span>
+        </a>
+
+        <p>Good things come to those who get things done.</p>
+
+        <a href="#home" class="back-to-top">
+            Back to top ↑
+        </a>
+
+    </footer>
+
+</body>
+</html>
